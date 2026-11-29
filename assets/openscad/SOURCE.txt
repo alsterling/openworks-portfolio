@@ -1,0 +1,8 @@
+OpenSCAD project renders by Al Sterling, used under the MIT license.
+https://github.com/alsterling/openscad-portfolio
+Source revision: 97d2b09cf977992264fda8b5391cfccb8b4d8186
+
+enclosure.png: 01-enclosure/render.png
+herringbone-gears.png: 02-herringbone-gears/render.png
+herringbone-detail.png: 02-herringbone-gears/render_detail.png
+flow-field-plate.png: 03-flow-field-plate/render.png

@@ -31,6 +31,7 @@ theme.addEventListener("click", () => {
 
 darkPreference.addEventListener("change", renderTheme);
 renderTheme();
+theme.hidden = false;
 
 function setMenu(open) {
   menu.hidden = !compact.matches;

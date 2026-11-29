@@ -13,18 +13,20 @@
 <a class="skip-link" href="#top">Skip to content</a>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span><span>Dece &amp; Al Sterling <span class="brand-program">· OpenWorks</span></span></a>
-    <nav id="sections" aria-label="Sections"><ul>
-      <li><a href="#team">Team</a></li>
-      <li><a href="#proof">Our AI work</a></li>
-      <li><a href="#how">How we work</a></li>
-      <li><a href="#example">Example</a></li>
-      <li><a href="#community">Community plan</a></li>
-      <li><a href="#workshop">Workshop</a></li>
-      <li><a href="#evidence">Evidence</a></li>
-    </ul></nav>
+    <a class="brand" href="#top"><span>Dece &amp; Al Sterling <span class="brand-program">· OpenWorks</span></span></a>
+    <nav id="sections" aria-label="Sections">
+      <ul>
+        <li><a href="#proof">Our AI work</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#how">How we work</a></li>
+        <li><a href="#example">Example</a></li>
+        <li><a href="#community">Community plan</a></li>
+        <li><a href="#workshop">Workshop</a></li>
+        <li><a href="#evidence">Evidence</a></li>
+      </ul>
+    </nav>
     <div class="header-controls">
-      <button class="theme-toggle" type="button" id="theme" aria-label="Toggle light or dark theme">
+      <button class="theme-toggle" type="button" id="theme" aria-label="Toggle light or dark theme" hidden>
         <span class="theme-icon" aria-hidden="true"></span><span class="theme-label">Theme</span>
       </button>
       <button class="menu-toggle" id="menu" type="button" aria-controls="sections" aria-expanded="false" hidden>Menu</button>
@@ -38,24 +40,117 @@
     <div class="hero-grid">
       <div class="hero-copy">
         <div class="eyebrow">OpenWorks Partner application · Chicago · A married two-person team</div>
-        <div class="names"><span class="person"><strong>Dece Sterling</strong> <span>Community &amp; Business Adoption Lead</span></span> <span class="names-join">+</span> <span class="person"><strong>Al Sterling</strong> <span>Technical AI Implementation Lead</span></span></div>
-        <h1 id="portfolio-title">Practical AI help for <em>Chicago's independent businesses,</em> built around what each owner wants.</h1>
+        <h1 id="portfolio-title"><span class="hero-statement">Practical AI help for Chicago's independent businesses,</span> <span class="hero-continuation">built around what each owner wants.</span></h1>
+        <div class="names">
+          <span class="person"><strong>Dece Sterling</strong> <span>Community &amp; Business Adoption Lead</span></span>
+          <span class="names-join">+</span>
+          <span class="person"><strong>Al Sterling</strong> <span>Technical AI Implementation Lead</span></span>
+        </div>
+        <p class="lead">Dece is a B2B sales professional who spends her working days with business owners and knows how to listen before proposing anything. Al is an engineer who builds practical AI tools and checks that they work.</p>
+        <div class="hero-actions">
+          <a class="primary-action" href="#proof">Our AI work<span class="arrow" aria-hidden="true"></span></a>
+          <a class="secondary-action" href="#evidence">Evidence<span class="arrow" aria-hidden="true"></span></a>
+        </div>
+        <p class="note hero-note">Our OpenWorks plans are <b>proposed</b>; we haven't started OpenWorks work. Existing work is labelled with its evidence below.</p>
       </div>
-      <figure class="hero-figure">
-        <img src="assets/chicago-streetscape.webp"
-          srcset="assets/chicago-streetscape-720.webp 720w, assets/chicago-streetscape.webp 1086w"
-          sizes="(max-width: 44rem) calc(100vw - 2rem), (max-width: 59rem) 42vw, (max-width: 90rem) 38vw, 34rem"
-          width="1086" height="1448" alt="Illustration of Chicago brick storefronts beside an elevated railway" fetchpriority="high">
-        <figcaption>Illustrative Chicago streetscape</figcaption>
-      </figure>
-      <p class="lead">Dece is a B2B sales professional who spends her working days with business owners and knows how to listen before proposing anything. Al is an engineer who builds practical AI tools and checks that they work. As OpenWorks Partners we would visit businesses in person, help each owner choose the one task where AI would help most, build it with the people who do the work, and come back to see whether it actually helped.</p>
+
+      <aside class="quick-proof" aria-labelledby="quick-proof-title">
+        <h2 id="quick-proof-title">Selected work</h2>
+        <ul class="quick-projects">
+          <li>
+            <a href="#proof-dece">
+              <span class="quick-summary">
+                <strong>Dece: customized contractor marketing</strong>
+                <span class="quick-description">Customized contractor flyers, reusable master templates and tailored follow-up drafts</span>
+              </span>
+              <span class="quick-status">Her own work</span>
+            </a>
+          </li>
+          <li>
+            <a href="#proof-cad">
+              <strong>From a description to a 3D model</strong>
+              <span class="quick-status">Public</span>
+            </a>
+          </li>
+        </ul>
+        <figure class="hero-figure">
+          <a href="#proof-cad" aria-label="View the OpenSCAD case study">
+            <img src="assets/openscad/herringbone-detail.png" width="1600" height="1200" alt="OpenSCAD detail render of a blue and a brass-colored herringbone gear" fetchpriority="high">
+          </a>
+          <figcaption>Herringbone gear pair · OpenSCAD project render</figcaption>
+        </figure>
+      </aside>
     </div>
-    <div class="stats" role="list">
-      <div class="stat" role="listitem"><div class="num">Visit first</div><div class="lbl">We start in the owner's shop or office, asking about their business. No pitch, no jargon.</div></div>
-      <div class="stat" role="listitem"><div class="num">Owner chooses</div><div class="lbl">One task that matters to them: more customers, fewer evening hours, fewer mistakes, or their own goal.</div></div>
-      <div class="stat" role="listitem"><div class="num">Build, then measure</div><div class="lbl">Built with the person who'll use it, checked at 2 and 6 weeks, and kept only if it helps.</div></div>
+
+    <div class="hero-approach">
+      <p class="hero-context">As OpenWorks Partners we would visit businesses in person, help each owner choose the one task where AI would help most, build it with the people who do the work, and come back to see whether it actually helped.</p>
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><div class="num">Visit first</div><div class="lbl">We start in the owner's shop or office, asking about their business. No pitch, no jargon.</div></div>
+        <div class="stat" role="listitem"><div class="num">Owner chooses</div><div class="lbl">One task that matters to them: more customers, fewer evening hours, fewer mistakes, or their own goal.</div></div>
+        <div class="stat" role="listitem"><div class="num">Build, then measure</div><div class="lbl">Built with the person who'll use it, checked at 2 and 6 weeks, and kept only if it helps.</div></div>
+      </div>
     </div>
-    <p class="note hero-note">Our OpenWorks plans are <b>proposed</b>; we haven't started OpenWorks work. Existing work is labelled with its evidence below.</p>
+  </div>
+</section>
+
+<section id="proof">
+  <div class="wrap">
+    <header class="section-heading">
+      <div class="eyebrow">Proof we can deliver</div>
+      <h2>What we've already done with AI</h2>
+    </header>
+    <div class="projects">
+      <article class="project" id="proof-dece">
+        <div class="project-heading"><h3>Dece: customized contractor marketing <span class="badge b-run">Her own work</span></h3></div>
+        <div class="project-copy">
+          <p>In HVAC sales, Dece used ChatGPT on her own initiative to develop <b>customized contractor flyers, reusable master templates and tailored follow-up drafts</b>. She checks product claims, branding and wording herself. The result is a set of contractor-specific deliverables and reusable starting points she can adapt. She also uses AI for territory research, visit planning and keeping her prospect tracker organized.</p>
+          <p class="facts">Owner-reported. Distribution, contractor response and sales effects aren't claimed; files not shown because they concern her employer's products and customers. <a href="https://github.com/alsterling/openworks-portfolio/blob/main/case-studies/05-practical-ai-in-sales.md">Details</a></p>
+        </div>
+      </article>
+      <article class="project" id="proof-cad">
+        <div class="project-heading"><h3>From a description to a 3D model <span class="badge b-public">Public</span></h3></div>
+        <div class="project-copy">
+          <p>GPT-assisted OpenSCAD turns plain-language requirements into editable parametric models with renders and STL files: a snap-fit enclosure, a herringbone gear pair and a flow-field plate. For fabricators and makers, it's a quick starting model they own.</p>
+          <p class="facts">Concept models; review before manufacturing. <a href="https://github.com/alsterling/openscad-portfolio">github.com/alsterling/openscad-portfolio</a></p>
+          <div class="project-renders">
+            <figure>
+              <img src="assets/openscad/enclosure.png" width="1600" height="1200" loading="lazy" alt="Exploded isometric view of a snap-fit enclosure and vented lid">
+              <figcaption>Snap-fit enclosure</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/openscad/herringbone-gears.png" width="1600" height="1200" loading="lazy" alt="Isometric view of two meshing herringbone gears">
+              <figcaption>Herringbone gear pair</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/openscad/flow-field-plate.png" width="1600" height="1200" loading="lazy" alt="Isometric view of a machined plate with parallel flow channels">
+              <figcaption>Flow-field plate</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+      <article class="project">
+        <div class="project-heading"><h3>Engineering Research <span class="badge b-public">Public alpha · open source</span></h3></div>
+        <div class="project-copy">
+          <p><b>Better purchasing decisions.</b> It checked 8 of 9 requirements for an industrial power supply against the makers' own documents, then <b>refused to recommend</b> what it couldn't verify and named the document to ask the supplier for. A person approves every step.</p>
+          <p class="facts">Runs in Claude Code; we'd teach the same method in ChatGPT. Used by its author; not a substitute for engineering judgment. <a href="https://github.com/alsterling/openworks-portfolio/blob/main/case-studies/01-engineering-research.md">Case study</a> · <a href="https://github.com/alsterling/engineering-research">github.com/alsterling/engineering-research</a></p>
+        </div>
+      </article>
+      <article class="project">
+        <div class="project-heading"><h3>AI Execution System <span class="badge b-run">In active personal use</span></h3></div>
+        <div class="project-copy">
+          <p>How Al runs his own AI work: every project starts from a goal, data is classified before use, AI may propose but a person approves, and misses are written down. These are the same habits we'd bring to every owner's project.</p>
+          <p class="facts">Private; in use since Oct 2026. <a href="https://github.com/alsterling/openworks-portfolio/blob/main/case-studies/02-ai-execution-system.md">Case study</a></p>
+        </div>
+      </article>
+      <article class="project">
+        <div class="project-heading"><h3>Coaching inquiry assistant <span class="badge b-proto">Implemented · synthetically validated</span></h3></div>
+        <div class="project-copy">
+          <p>Built in <b>ChatGPT Business, the same tool OpenWorks participants receive</b>, for Dece's small coaching practice. It sorts each inquiry and drafts a reply for the owner to approve. Unknown prices stay blank, private details are never echoed, and a safety concern means "respond personally". Synthetic tests in ChatGPT Business: privacy passed, 7/7 appropriate (manual review).</p>
+          <p class="facts">With about one inquiry a month, we stopped there instead of automating further. Founder-operated: Dece owns the practice. <a href="https://github.com/alsterling/openworks-portfolio/blob/main/case-studies/03-dc-sterling-assistant.md">Case study</a></p>
+        </div>
+      </article>
+    </div>
+    <p class="note">Other projects (Capability Radar, a personal AI control plane, a source-traced research tool): <a href="https://github.com/alsterling/openworks-portfolio/blob/main/case-studies/04-supporting-projects.md">details and limitations</a>.</p>
   </div>
 </section>
 
@@ -89,52 +184,6 @@
       </article>
     </div>
     <p class="note">Professional history and day-to-day AI use are owner-reported; resumes available on request. Employers and customers are deliberately not named. <a href="https://github.com/alsterling/openworks-portfolio/blob/main/TEAM.md">Full biographies</a></p>
-  </div>
-</section>
-<section id="proof">
-  <div class="wrap">
-    <header class="section-heading">
-      <div class="eyebrow">Proof we can deliver</div>
-      <h2>What we've already done with AI</h2>
-    </header>
-    <div class="projects">
-      <article class="project">
-        <div class="project-heading"><h3>Dece: customized contractor marketing <span class="badge b-run">Her own work</span></h3></div>
-        <div class="project-copy">
-          <p>In HVAC sales, Dece used ChatGPT on her own initiative to develop <b>customized contractor flyers, reusable master templates and tailored follow-up drafts</b>. She checks product claims, branding and wording herself. The result is a set of contractor-specific deliverables and reusable starting points she can adapt. She also uses AI for territory research, visit planning and keeping her prospect tracker organized.</p>
-          <p class="facts">Owner-reported. Distribution, contractor response and sales effects aren't claimed; files not shown because they concern her employer's products and customers. <a href="https://github.com/alsterling/openworks-portfolio/blob/main/case-studies/05-practical-ai-in-sales.md">Details</a></p>
-        </div>
-      </article>
-      <article class="project">
-        <div class="project-heading"><h3>From a description to a 3D model <span class="badge b-public">Public</span></h3></div>
-        <div class="project-copy">
-          <p>GPT-assisted OpenSCAD turns plain-language requirements into editable parametric models with renders and STL files: a snap-fit enclosure, a herringbone gear pair and a flow-field plate. For fabricators and makers, it's a quick starting model they own.</p>
-          <p class="facts">Concept models; review before manufacturing. <a href="https://github.com/alsterling/openscad-portfolio">github.com/alsterling/openscad-portfolio</a></p>
-        </div>
-      </article>
-      <article class="project">
-        <div class="project-heading"><h3>Engineering Research <span class="badge b-public">Public alpha · open source</span></h3></div>
-        <div class="project-copy">
-          <p><b>Better purchasing decisions.</b> It checked 8 of 9 requirements for an industrial power supply against the makers' own documents, then <b>refused to recommend</b> what it couldn't verify and named the document to ask the supplier for. A person approves every step.</p>
-          <p class="facts">Runs in Claude Code; we'd teach the same method in ChatGPT. Used by its author; not a substitute for engineering judgment. <a href="https://github.com/alsterling/openworks-portfolio/blob/main/case-studies/01-engineering-research.md">Case study</a> · <a href="https://github.com/alsterling/engineering-research">github.com/alsterling/engineering-research</a></p>
-        </div>
-      </article>
-      <article class="project">
-        <div class="project-heading"><h3>AI Execution System <span class="badge b-run">In active personal use</span></h3></div>
-        <div class="project-copy">
-          <p>How Al runs his own AI work: every project starts from a goal, data is classified before use, AI may propose but a person approves, and misses are written down. These are the same habits we'd bring to every owner's project.</p>
-          <p class="facts">Private; in use since Oct 2026. <a href="https://github.com/alsterling/openworks-portfolio/blob/main/case-studies/02-ai-execution-system.md">Case study</a></p>
-        </div>
-      </article>
-      <article class="project">
-        <div class="project-heading"><h3>Coaching inquiry assistant <span class="badge b-proto">Implemented · synthetically validated</span></h3></div>
-        <div class="project-copy">
-          <p>Built in <b>ChatGPT Business, the same tool OpenWorks participants receive</b>, for Dece's small coaching practice. It sorts each inquiry and drafts a reply for the owner to approve. Unknown prices stay blank, private details are never echoed, and a safety concern means "respond personally". Synthetic tests in ChatGPT Business: privacy passed, 7/7 appropriate (manual review).</p>
-          <p class="facts">With about one inquiry a month, we stopped there instead of automating further. Founder-operated: Dece owns the practice. <a href="https://github.com/alsterling/openworks-portfolio/blob/main/case-studies/03-dc-sterling-assistant.md">Case study</a></p>
-        </div>
-      </article>
-    </div>
-    <p class="note">Other projects (Capability Radar, a personal AI control plane, a source-traced research tool): <a href="https://github.com/alsterling/openworks-portfolio/blob/main/case-studies/04-supporting-projects.md">details and limitations</a>.</p>
   </div>
 </section>
 
