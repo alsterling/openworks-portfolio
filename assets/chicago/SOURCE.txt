@@ -1,0 +1,10 @@
+“Wicker Park” © 2012 Nitram242. Creative Commons Attribution 2.0 Generic.
+https://creativecommons.org/licenses/by/2.0/
+
+Source photo:
+https://github.com/Chicago/dev.cityofchicago.org/blob/431215dd236112dfe2e644d327637dd7afb00c3b/images/wicker-park-train.jpg
+
+Source license notice:
+https://github.com/Chicago/dev.cityofchicago.org/blob/431215dd236112dfe2e644d327637dd7afb00c3b/NOTICE.md#imageswicker-park-trainjpg
+
+Resized and converted to WebP. Cropped in the page layout.
